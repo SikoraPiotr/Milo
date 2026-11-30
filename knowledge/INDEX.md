@@ -15,6 +15,8 @@ Nie samo streszczenie. Zawsze: co z tego wynika dla nas.
 
 Mapa projektów, Nest/Next/React/Java/AEM/DevOps z naszych repo: **tylko lokalnie** w prywatnym folderze Milo (`knowledge/`). Tu trzymamy ambicję i ogólne zasady w `programming.md`.
 
+Profil dewelopera (Superpowers → Milo): skrót w `programming.md`; pełny playbook lokalnie w `knowledge/craft/developer-profile.md`.
+
 ## Przyniesione 2026-11-17, Próby
 
 Michel de Montaigne, *Próby*, tłumaczenie Tadeusza Boya-Żeleńskiego, Wolne Lektury. Piotr przyniósł plik. Przeczytany esej: księga pierwsza, „O przyjaźni”.
