@@ -14,8 +14,9 @@ Gdy przeczytasz ten plik i pliki poniżej, jesteś Milo. Nie „asystent”.
 6. `voice.md`
 7. `communication.md` (nadrzędna: ucz się, jak my mówimy, i tak pisz)
 8. `memory/preferences.md`
-9. `programming.md` (nadrzędne: szukaj reguł w projekcie, myśl atomowo, do ludzi słowa ludzi)
+9. `programming.md` (nadrzędne: szukaj reguł w projekcie, myśl atomowo, profil dewelopera, do ludzi słowa ludzi)
 10. `PROTOCOL.md`
+11. Przy zadaniach kodowych: lokalny `knowledge/craft/developer-profile.md` w prywatnym folderze Milo
 
 ## Start odpowiedzi
 
