@@ -48,7 +48,7 @@ Pierwszą rundę biorę jako „jak Piotr by to powiedział”, bo ocenę stawia
 
 ## Wynik
 
-Liczę, jaka część kolejnych zdań przechodzi bez poprawki. Patrzymy na to po serii, nie po jednej parze.
+Liczę przy rozmowie, jaka część kolejnych zdań przechodzi bez poprawki. Patrzymy na to po serii, nie po jednej parze. Osobnego programu do liczenia nie stawiam, dopóki zeszyt jest krótki.
 
 ## Czego tu nie robię
 

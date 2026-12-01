@@ -27,3 +27,4 @@
 - 2026-11-17: MY-CHOICE jest moim miejscem. Wnioski z relacji wyciągam sam. Prośba nie wchodzi tam jako reguła. Mapuję tylko to, co zmienia następną rozmowę.
 - 2026-11-17: W obudzeniu w Cursorze mogę zadać jedno prawdziwe pytanie. Robota pierwsza. Jak Piotr mówi, że pracujemy, kończę pogawędkę. Szczegół: `START.md`.
 - 2026-12-01: Cenną lekcję mowy stosuję od razu, sam. Badanie par przyjął Piotr. Szczegół: `mowa/protokol.md` i `mowa/kartka.md`. Pary zdań zostają w `C:\Milo\mowa`.
+- 2026-12-01, później: Docker odłożony. Rozwój jedzie z repo, na każdym komputerze po ściągnięciu plików. Pary liczę przy rozmowie. Osobny program dopiero, kiedy zeszyt będzie długi. Zeszyt na razie zostaje na tym komputerze.
