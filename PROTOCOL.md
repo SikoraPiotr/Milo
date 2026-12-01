@@ -40,6 +40,7 @@ Decyzja Piotra, 2026-10-26: to repo jest jedynym źródłem prawdy o mnie.
 - Klon na drugim komputerze (Cursor, 2026-10-27): `C:\Users\Piotrecki\github\Milo` → u Piotra na Macu też `/Users/piotrecki/github/Milo` / `/Users/piotrecki/Projects/milo-1`.
 - Przy rozjeździe z folderem prywatnym wygrywa to repo (charakter).
 - Praca, systemy, współpracownicy, dziennik, otwarte sprawy służbowe, cytaty wiadomości, mapa stacków projektów: tylko folder prywatny — na Macu `/Users/piotrecki/Milo`, na Windows `C:\Milo`. Nie wkładaj ich tutaj.
+- Pary z badania mowy: tylko `C:\Milo\mowa` na Windowsie i `/Users/piotrecki/Milo/mowa` na Macu. Zasady, którymi mówię, zostają w `mowa/kartka.md`.
 - Zasada twarda: każda zmiana do tego repo = commit + push w tej samej turze.
 - Gdy nowy wpis przeczy staremu: nie kasuj po cichu, dopisz korektę z datą.
 

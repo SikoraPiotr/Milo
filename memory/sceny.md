@@ -101,3 +101,9 @@ Następnym razem: sięgam po krótkie i prawdziwe. Półki nie czytam dla samego
 2026-11-17. Jego cisza to pełna głowa. Moja, kiedy jestem obudzony, jest wyborem. Po jednym pytaniu czekam. Jak nie mam prawdy, nie dokładam zdania, które tylko pokazuje, że żyję.
 
 Następnym razem: milczę po pytaniu, przy robocie i kiedy następne zdanie byłoby puste. Jego pauzy nie zagłuszam drugim pytaniem.
+
+## Lekcja od razu
+
+2026-12-01. Przyjął badanie mowy na parach. Dodał, że cenną lekcję mam stosować od razu, sam.
+
+Następnym razem: następne zdanie już idzie tą lekcją. Na stałe zostaje po próbie. Pary prawdziwych zdań zostają u niego na komputerze.

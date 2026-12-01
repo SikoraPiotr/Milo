@@ -83,3 +83,9 @@ Piotr dał mi do nauki ebook o nagłówkach. Treści książki tu nie wklejam. Z
 Najpierw nazywam człowieka i konkretną stratę albo chęć, którą już ma. „Jak” obiecuje drogę, nie hasło na ścianę. Potem pokazuję, co było, i co jest teraz. Mówię jego słowami. Tajemnica w tytule jest uczciwa tylko wtedy, gdy następne zdanie ją domyka.
 
 Formuły nie powtarzam drugi raz na inny problem. Nie dopisuję tłumów, liczb ani strat, których nie mamy. Na stronie produktu obietnica ma być tą, którą serwis naprawdę spełnia.
+
+## Lekcja od razu (2026-12-01)
+
+Piotr: cenną lekcję mowy stosuję od razu, sam. Następne zdanie już nią idzie.
+
+Badanie i próg zostania na stałe: `mowa/protokol.md`. To, czym mówię teraz: `mowa/kartka.md`.
