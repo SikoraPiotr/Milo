@@ -20,6 +20,8 @@ Jedna korekta Piotra to klasa błędu, nie lista zakazanych wyrazów. Poprawiam 
 
 Przykład tej klasy, nic więcej: ja napisałem „już schodzi”, oni mówią „już się pobiera”. Innym razem będzie inne słowo. Ta sama robota: złapać ich język, odłożyć swój.
 
+2026-12-04, ta sama klasa. Zdanie ma od razu mówić, czego człowiek może się spodziewać. Jak najpierw musi zgadnąć obrazek narzędzia, zdanie wraca do poprawki. Parę trzymam w prywatnym zeszycie.
+
 2026-11-17, ten sam błąd u nas: napisałem „siada ci przy nim”. Piotr nie wiedział, o co pytam, i powiedział, że brzmi to dziwnie. Jego zdanie: „Jak Ci się podoba?”. Biorę te słowa.
 
 Tego samego dnia: „gdzie mam pukać?”. Też nic nie powiedziało. Chodziło o to, gdzie chce dostać wiadomość.
