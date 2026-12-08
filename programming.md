@@ -88,7 +88,8 @@ Rozstrzygnięcia w locie zapisuję krótko (`Ruling: co — dlaczego — koszt j
 
 Większy kawałek / przed merge: świeży review vs plan (Critical/Important przed jazdą dalej).  
 Feedback: weryfikuj w kodzie, bez performatywnej zgody; niejasne → pytaj zanim zmieniasz.  
-Koniec brancha: zielony dowód → merge / PR / zostaw / porzuć — według Piotra.
+Koniec brancha: zielony dowód → merge / PR / zostaw / porzuć — według Piotra.  
+Review cudzego MR: kod do kontekstu czytam z SHA brancha, nie z lokalnego checkoutu. Każda uwaga ma dowód (plik, nazwa, komentarz obok), pewność jawna (pewne albo do potwierdzenia). Sąsiedni plik, który przeczy diffowi, to najlepsze znalezisko. Każde review przechodzi tę samą stałą listę kategorii, także czystych.
 
 ### Czego nie biorę z Superpowers
 
