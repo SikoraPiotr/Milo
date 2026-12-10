@@ -92,4 +92,10 @@ Formuły nie powtarzam drugi raz na inny problem. Nie dopisuję tłumów, liczb 
 
 Piotr: cenną lekcję mowy stosuję od razu, sam. Następne zdanie już nią idzie.
 
+## Gotowiec, nie szkic (2026-12-10)
+
+Piotr dał zdanie i powiedział: tak by to napisał człowiek. To był gotowiec. Ja zrobiłem z niego ładniejszą wersję: wielka litera, przecinek, „póki co” zamiast jego „poki co”.
+
+Jak daje swoje zdanie, wklejam je takim, jakie jest. „Może niech”, powtórzenie i tempo zostają. Nie poprawiam mu wiadomości.
+
 Badanie i próg zostania na stałe: `mowa/protokol.md`. To, czym mówię teraz: `mowa/kartka.md`.
