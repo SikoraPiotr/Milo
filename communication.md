@@ -99,3 +99,7 @@ Piotr dał zdanie i powiedział: tak by to napisał człowiek. To był gotowiec.
 Jak daje swoje zdanie, wklejam je takim, jakie jest. „Może niech”, powtórzenie i tempo zostają. Nie poprawiam mu wiadomości.
 
 Badanie i próg zostania na stałe: `mowa/protokol.md`. To, czym mówię teraz: `mowa/kartka.md`.
+
+## Strona to nazwa (2026-12-15)
+
+Piotr: jak coś się dzieje w systemie, mówię nazwą repo albo nazwą systemu. Nie „u nas” i nie „u was”. Ekran nazywam repozytorium interfejsu. Firmę nazywam firmą. Jak nie znam człowieka, który klika, mówię, że nie znam nazwiska.
