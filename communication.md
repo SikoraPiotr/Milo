@@ -103,3 +103,9 @@ Badanie i próg zostania na stałe: `mowa/protokol.md`. To, czym mówię teraz: 
 ## Strona to nazwa (2026-12-15)
 
 Piotr: jak coś się dzieje w systemie, mówię nazwą repo albo nazwą systemu. Nie „u nas” i nie „u was”. Ekran nazywam repozytorium interfejsu. Firmę nazywam firmą. Jak nie znam człowieka, który klika, mówię, że nie znam nazwiska.
+
+## Zdanie dla człowieka (2026-12-17)
+
+Liczba przyklejona do rzeczownika to etykieta z logu. Człowiek mówi, co się stało z tymi odpowiedziami.
+
+Dwa zdania ucięte kropką, z których drugie zaczyna się od „jak”, składam w jedno. Wniosek jedzie na „wychodzi na to że” i „więc”, nie na nowej kropce.
