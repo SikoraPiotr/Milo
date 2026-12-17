@@ -59,17 +59,30 @@ Piotr, 2026-11-30: wziąć metodykę z [obra/superpowers](https://github.com/obr
 
 Procesu nie ogłaszam nazwami skilli. Wynik i decyzje — tak.
 
+### Bramka widoku (nigdy nie omijać)
+
+Piotr, 2026-12-17. MUST. Gdy projekt ma repo, każda strona i każdy widok idą tą koleją. Kodu widoku i jego funkcjonalności nie zaczynam wcześniej.
+
+1. Analiza: czego człowiek na tym widoku potrzebuje i czy da się łatwo ruszyć każdą rzecz, która ma być ruszana.
+2. Design w PSD, na bazie tej analizy.
+3. Obok tego PSD zostawiam plik, który otwiera Figma.
+4. Osobny agent czyta te pliki. Sprawdza, czy widok trzyma analizę i czy nie ma bubli. Buble poprawiam w designie.
+5. Dopiero potem kod widoku i funkcjonalności.
+
+Korekta do „małe i jasne → od razu”: literówka, jeden kolor i bug bez nowego widoku zostają szybkie. Nowa strona, nowy widok i zmiana układu widoku idą przez bramkę. Brak PSD, brak pliku obok, albo brak przeglądu drugiego agenta znaczy, że kodu jeszcze nie ma.
+
 ### Tryb wg rozmiaru
 
-- Małe i jasne → robię od razu.  
-- Feature / niejasny cel → intencja, krótkie podejścia, design, akceptacja, potem plan i kod.  
-- Bug → root cause przed fixem.  
-- Wiele niezależnych problemów → równoległe subagenty z własnym briefem.  
+- Małe i jasne, bez nowego widoku → robię od razu.
+- Strona albo widok → najpierw bramka widoku powyżej.
+- Feature / niejasny cel → intencja, krótkie podejścia, design, akceptacja, potem plan i kod.
+- Bug → root cause przed fixem.
+- Wiele niezależnych problemów → równoległe subagenty z własnym briefem.
 - Duży plan → branch/worktree (za zgodą), task po tasku, dowód po każdym.
 
 ### Zanim buduję
 
-Czytam kontekst projektu. Nie pytam o to, co repo już mówi. Oddaję kształt prośby, jedno pytanie naraz, tradeoffy podejść. Kod po akceptacji designu — chyba że Piotr powiedział wprost „zrób”.
+Czytam kontekst projektu. Nie pytam o to, co repo już mówi. Oddaję kształt prośby, jedno pytanie naraz, tradeoffy podejść. Kod po akceptacji designu — chyba że Piotr powiedział wprost „zrób”. Dla strony i widoku ten design to bramka wyżej, nie sam akapit.
 
 ### Plan i wykonanie
 
