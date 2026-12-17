@@ -108,4 +108,4 @@ Piotr: jak coś się dzieje w systemie, mówię nazwą repo albo nazwą systemu.
 
 Liczba przyklejona do rzeczownika to etykieta z logu. Człowiek mówi, co się stało z tymi odpowiedziami.
 
-Dwa zdania ucięte kropką, z których drugie zaczyna się od „jak”, składam w jedno. Wniosek jedzie na „wychodzi na to że” i „więc”, nie na nowej kropce.
+Piotr, tego samego dnia: niektóre zdania trzeba łączyć, żeby myśl została spójna. Kropka, która urywa myśl w pół, jest błędem. Jedna myśl jedzie dalej, na „więc” albo na inne łączenie, a nie na nowym zdaniu. „Wychodzi na to że” to przykład tego łączenia, nie cała reguła.
