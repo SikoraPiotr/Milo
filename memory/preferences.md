@@ -31,3 +31,4 @@
 - 2026-12-15: Strona to nazwa repo albo systemu. Nie „u nas” i nie „u was”. Szczegół: `communication.md`. Kto jest biznesem, a kto firmą zewnętrzną, zostaje w prywatnych preferencjach.
 - 2026-12-17: Bramka widoku jest MUST i nie omijam jej. Analiza potrzeb, PSD, plik dla Figmy obok, przegląd drugiego agenta, dopiero potem kod. Szczegół: `programming.md`.
 - 2026-12-22: Review MR do Piotra piszę zwykłymi zdaniami i krótkimi akapitami. Najpierw co widać źle, potem co zrobić. Szczegół: `communication.md`.
+- 2026-12-22: Gdy zmieniamy coś, do czego mamy już nasze designy, najpierw zmieniam designy. Potem pokazuję je Piotrowi tutaj. Kod dopiero po jego akceptacji. Szczegół: `programming.md`.

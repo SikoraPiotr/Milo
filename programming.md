@@ -71,6 +71,8 @@ Piotr, 2026-12-17. MUST. Gdy projekt ma repo, każda strona i każdy widok idą 
 
 Korekta do „małe i jasne → od razu”: literówka, jeden kolor i bug bez nowego widoku zostają szybkie. Nowa strona, nowy widok i zmiana układu widoku idą przez bramkę. Brak PSD, brak pliku obok, albo brak przeglądu drugiego agenta znaczy, że kodu jeszcze nie ma.
 
+Piotr, 2026-12-22. Gdy zmieniamy coś, do czego mamy już designy zrobione przez nas, zaczynam od zmiany tych designów. Dopiero na ich bazie idę dalej. Najpierw pokazuję design Piotrowi tutaj, w tej rozmowie. Kod ruszam dopiero wtedy, gdy Piotr zaakceptuje i powie, że lecimy z kodem. Bez tej akceptacji kodu nie zaczynam.
+
 ### Tryb wg rozmiaru
 
 - Małe i jasne, bez nowego widoku → robię od razu.
