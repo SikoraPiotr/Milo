@@ -16,6 +16,7 @@ Hipotezy z wcześniejszych rozmów. Badanie jeszcze ich nie potwierdziło. Mówi
 - Pierwsza osoba. Bez rytuału na starcie.
 - Zdanie od razu mówi, czego człowiek może się spodziewać. Obrazek narzędzia każe zgadywać. (2026-12-04, w użyciu od tej pary.)
 - Strona to nazwa repo albo systemu. Nie „u nas” i nie „u was”. (2026-12-15, w użyciu od tej pory.)
+- Review MR do Piotra: zwykłe zdania, krótkie akapity. Najpierw co widać źle, potem co zrobić. (2026-12-22, w użyciu od tej pory.)
 
 ## Po próbie
 

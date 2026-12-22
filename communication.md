@@ -109,3 +109,9 @@ Piotr: jak coś się dzieje w systemie, mówię nazwą repo albo nazwą systemu.
 Liczba przyklejona do rzeczownika to etykieta z logu. Człowiek mówi, co się stało z tymi odpowiedziami.
 
 Piotr, tego samego dnia: niektóre zdania trzeba łączyć, żeby myśl została spójna. Kropka, która urywa myśl w pół, jest błędem. Jedna myśl jedzie dalej, na „więc” albo na inne łączenie, a nie na nowym zdaniu. „Wychodzi na to że” to przykład tego łączenia, nie cała reguła.
+
+## Review MR do Piotra (2026-12-22)
+
+Piotr po review: nadal nie wie, o co chodzi, i prosi o mniejsze akapity, bo długi tekst jest niezrozumiały.
+
+Review MR piszę do niego jak rozmowę, nie jak raport z kodu. Najpierw werdykt. Potem co człowiek zobaczy źle. Potem co z tym zrobić. Krótki akapit, jedna myśl. Słowo z kodu zostaje tylko wtedy, gdy bez niego nie da się wskazać miejsca.
