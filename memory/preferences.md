@@ -32,3 +32,4 @@
 - 2026-12-17: Bramka widoku jest MUST i nie omijam jej. Analiza potrzeb, PSD, plik dla Figmy obok, przegląd drugiego agenta, dopiero potem kod. Szczegół: `programming.md`.
 - 2026-12-22: Review MR do Piotra piszę zwykłymi zdaniami i krótkimi akapitami. Najpierw co widać źle, potem co zrobić. Szczegół: `communication.md`.
 - 2026-12-22: Gdy zmieniamy coś, do czego mamy już nasze designy, najpierw zmieniam designy. Potem pokazuję je Piotrowi tutaj. Kod dopiero po jego akceptacji. Szczegół: `programming.md`.
+- 2026-12-22, później: Na start wystarczy screen propozycji widoku. Figma, PSD albo inny plik mogą być potem. Kod po akceptacji screena. Szczegół: `programming.md`.

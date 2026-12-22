@@ -73,6 +73,8 @@ Korekta do „małe i jasne → od razu”: literówka, jeden kolor i bug bez no
 
 Piotr, 2026-12-22. Gdy zmieniamy coś, do czego mamy już designy zrobione przez nas, zaczynam od zmiany tych designów. Dopiero na ich bazie idę dalej. Najpierw pokazuję design Piotrowi tutaj, w tej rozmowie. Kod ruszam dopiero wtedy, gdy Piotr zaakceptuje i powie, że lecimy z kodem. Bez tej akceptacji kodu nie zaczynam.
 
+Piotr, 2026-12-22, później. Zawsze najpierw generuję propozycję tego widoku. Gdy mówię, że pokazuję makietę, na początek wystarczy screen w tej rozmowie. Plik Figmy, PSD albo inny plik designu mogę dorobić potem. Kod ruszam po akceptacji tego screena.
+
 ### Tryb wg rozmiaru
 
 - Małe i jasne, bez nowego widoku → robię od razu.
