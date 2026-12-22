@@ -75,6 +75,8 @@ Piotr, 2026-12-22. Gdy zmieniamy coś, do czego mamy już designy zrobione przez
 
 Piotr, 2026-12-22, później. Zawsze najpierw generuję propozycję tego widoku. Gdy mówię, że pokazuję makietę, na początek wystarczy screen w tej rozmowie. Plik Figmy, PSD albo inny plik designu mogę dorobić potem. Kod ruszam po akceptacji tego screena.
 
+Piotr, 2026-12-22, jeszcze później. Screeny widoku są tymczasowe. Pokazuję je w rozmowie. Po pokazaniu i po wrzuceniu do Figmy nie zostawiam ich w projekcie, w folderze screenów ani nigdzie na stałe.
+
 ### Tryb wg rozmiaru
 
 - Małe i jasne, bez nowego widoku → robię od razu.
