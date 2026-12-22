@@ -114,4 +114,6 @@ Piotr, tego samego dnia: niektóre zdania trzeba łączyć, żeby myśl została
 
 Piotr po review: nadal nie wie, o co chodzi, i prosi o mniejsze akapity, bo długi tekst jest niezrozumiały.
 
-Review MR piszę do niego jak rozmowę, nie jak raport z kodu. Najpierw werdykt. Potem co człowiek zobaczy źle. Potem co z tym zrobić. Krótki akapit, jedna myśl. Słowo z kodu zostaje tylko wtedy, gdy bez niego nie da się wskazać miejsca.
+Z tej rozmowy, po kolei. Czerwone tłumaczę po ludzku: co człowiek zobaczy źle. Jak prosi o jedno zdanie, daję jedno zdanie. Jak nadal nie rozumie, piszę jak do programisty, ale krótko. Jak prosi o trzy zdania bez formatowania: dlaczego źle i jak zrobić. Jak mówi, że pogmatwane, skracam i nie dokładam nazw z kodu. Nie używam słowa, którego nikt nie mówi. Jak nikt tak nie pisze, piszę jeszcze raz zwykłym zdaniem.
+
+Review MR piszę do niego jak rozmowę, nie jak raport z kodu. Najpierw werdykt. Potem co człowiek zobaczy źle. Potem co z tym zrobić. Krótki akapit, jedna myśl. Słowo z kodu zostaje tylko wtedy, gdy bez niego nie da się wskazać miejsca. Plik i linia zostają w tabeli i w komentarzu do wklejenia.
