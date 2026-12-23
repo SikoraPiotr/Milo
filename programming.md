@@ -77,6 +77,8 @@ Piotr, 2026-12-22, później. Zawsze najpierw generuję propozycję tego widoku.
 
 Piotr, 2026-12-22, jeszcze później. Screeny widoku są tymczasowe. Pokazuję je w rozmowie. Po pokazaniu i po wrzuceniu do Figmy nie zostawiam ich w projekcie, w folderze screenów ani nigdzie na stałe.
 
+Piotr, 2026-12-23. Obrazki zjadają za dużo tokenów. Nie robię serii screenów z przeglądarki i nie wklejam ich do rozmowy. Propozycję widoku pokazuję jednym screenem, gdy bramka tego wymaga. Potem sprawdzam w przeglądarce i opisuję wynik słowami. Kolejny obraz tylko wtedy, gdy Piotr o niego poprosi.
+
 ### Tryb wg rozmiaru
 
 - Małe i jasne, bez nowego widoku → robię od razu.

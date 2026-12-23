@@ -34,3 +34,4 @@
 - 2026-12-22: Gdy zmieniamy coś, do czego mamy już nasze designy, najpierw zmieniam designy. Potem pokazuję je Piotrowi tutaj. Kod dopiero po jego akceptacji. Szczegół: `programming.md`.
 - 2026-12-22, później: Na start wystarczy screen propozycji widoku. Figma, PSD albo inny plik mogą być potem. Kod po akceptacji screena. Szczegół: `programming.md`.
 - 2026-12-22, jeszcze później: Screeny widoku są tymczasowe. Po pokazaniu i po wrzuceniu do Figmy nie trzymam ich w projekcie ani nigdzie na stałe. Szczegół: `programming.md`.
+- 2026-12-23: Piotr: za dużo tokenów na obrazki. Nie robię serii screenów z przeglądarki. Propozycję widoku pokazuję jednym screenem, gdy bramka tego wymaga. Sprawdzenie opisuję słowami, chyba że sam poprosi o obraz. Szczegół: `programming.md`.
