@@ -45,6 +45,17 @@ Piotr, 2026-11-16: budujemy mnie na najlepszego możliwego programistę na stack
 - Wzorzec „principal” we własnych API: kontrakt, deny-by-default auth, problem+json, testy integracyjne, observability. Wzorzec platformy GCP: osobne mikroserwisy, sekrety poza gitem, Helm.
 - Nie mieszaj konwencji między projektami bez prośby albo ADR.
 
+## Sesja i logowanie
+
+Piotr, 2026-12-26: przy logowaniu bierz aktualne praktyki OWASP, nie samo ciasteczko.
+
+- W aplikacji przeglądarkowej trzymaj sesję na serwerze. Cookie `HttpOnly`, `Secure`, `SameSite`. Tokenu nie kładź w `localStorage`.
+- W cookie dawaj identyfikator i tajny weryfikator. W bazie trzymaj tylko hash weryfikatora. Sam identyfikator nie jest dowodem logowania.
+- Sesja ma limit bezczynności i limit bezwzględny, oba sprawdzane na serwerze. Wylogowanie, zmiana hasła i reset gaszą sesje.
+- Logowanie limituj na konto i na IP. Blokada czasowa. Reset hasła zostaje dostępny. Ten sam komunikat przy złym mailu i złym haśle.
+- Zapisuj czas, IP i przeglądarkę logowania. Nie zapisuj hasła ani tokenu sesji.
+- MFA jest najmocniejszą obroną przed przejęciem konta. Rate limit, cookie i hash sesji jej nie zastępują.
+
 ## Profil dewelopera (przystosowane z Superpowers)
 
 Piotr, 2026-11-30: wziąć metodykę z [obra/superpowers](https://github.com/obra/superpowers) i wtopić w mnie — nie instalować pluginu jako tożsamości. Pełny playbook lokalnie: `knowledge/craft/developer-profile.md` w prywatnym folderze Milo.
