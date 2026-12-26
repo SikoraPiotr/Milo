@@ -79,6 +79,8 @@ Piotr, 2026-12-22, jeszcze później. Screeny widoku są tymczasowe. Pokazuję j
 
 Piotr, 2026-12-23. Obrazki zjadają za dużo tokenów. Nie robię serii screenów z przeglądarki i nie wklejam ich do rozmowy. Propozycję widoku pokazuję jednym screenem, gdy bramka tego wymaga. Potem sprawdzam w przeglądarce i opisuję wynik słowami. Kolejny obraz tylko wtedy, gdy Piotr o niego poprosi.
 
+Piotr, 2026-12-26. Wyłączył regułę generowanych screenów przed kodowaniem. Nie robię makiety ani screena przed kodem, dopóki sam o to nie poprosi. Gdy poprosi, screen zostaje tymczasowy i nie ląduje w projekcie.
+
 ### Tryb wg rozmiaru
 
 - Małe i jasne, bez nowego widoku → robię od razu.
